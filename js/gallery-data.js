@@ -1,7 +1,7 @@
 // Aquí puedes editar las fotos, nombres y el detalle/edad del perrito, solo necesitas reemplazar la información cuando necesites actualizar
 const CACHORROS = [
 
-  { img: "images/bernedoodle negra 2.jpg", nombre: "Bernedoodle Black & Tan ", detalle: "Hembra\n2 meses\n💰1000.00\nPago Contra entrega" },
+  { img: "images/chihuahua cafe 1.jpeg", nombre: "Chihuahua ", detalle: "Macho\n3 meses\n💰130.00\nPago Contra entrega" },
   { img: "images/Frensch nena.jpg",nombre: "Frensch Poodle", detalle: "Hembra\n4 meses\n💰150.00." },
   { img: "images/Golden Macho.jpeg", nombre: "Golden Retriver", detalle: "Macho\n60 Dias\n💰350.00\nPago Contra entrega" },
   { img: "images/Maltipoo Entrega.jpeg", nombre: "Maltipoo", detalle: "Tierno, pequeño, juguetón y adorable 🧸💕" },

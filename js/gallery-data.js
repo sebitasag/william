@@ -1,11 +1,11 @@
 // Aquí puedes editar las fotos, nombres y el detalle/edad del perrito, solo necesitas reemplazar la información cuando necesites actualizar
 const CACHORROS = [
 
-  { img: "images/Caniche Ojos Claros.jpeg", nombre: "Caniche Ojos Claros", detalle: "Macho\n2 meses\n💰280.00\nEnvios Nacionales" },
-  { img: "images/Chihuahua.png",nombre: "Chihuahua", detalle: "Macho\n4 meses\n💰120.00\nEnvios Nacionales." },
-  { img: "images/Entrega Caniche 2.jpeg", nombre: "Caniche", detalle: "Una entrega llena de ternura y alegría. ¡Que comiencen muchas aventuras juntos! ❤️" },
-  { img: "images/Entrega Pastora.jpeg", nombre: "Pastor Alemán", detalle: "Una nueva integrante llega a casa para llenar de amor y compañía a su familia. 🐾" },
-  { img: "images/Frensch Poodle M.jpeg", nombre: "Frensch Poodle", detalle: "Disponible Macho y hembra\n2 meses\n💰280.00\nEnvios Nacionales" },
+  { img: "images/entrega Peru.jpeg", nombre: "Goldendoodle", detalle: "¡El amor no tiene fronteras! Nuestro hermoso Goldendoodle viajó desde Ecuador hasta Perú para comenzar una nueva aventura junto a su familia. ❤️🐾 ¡Gracias por confiar en nosotros!" },
+  { img: "images/Schnauzer H.jpeg",nombre: "Schnauzer", detalle: "Hembra y Macho\n2 meses\n💰350.00\nEnvios Nacionales." },
+  { img: "images/Entrega Frensch - copia.jpeg", nombre: "Frensch Poodle", detalle: "¡Un compañero fiel llega a su nuevo hogar!" },
+  { img: "images/Cockapoo.jpeg", nombre: "Cockapoo", detalle: "Macho\n2 meses\n💰1000.00\nEnvios Nacionales" },
+  { img: "images/Beagle H.jpeg", nombre: "Beagle", detalle: "Hembra\n2 meses\n💰350.00\nPago contra entrega." },
   { img: "images/Labradoodle Cafe.jpg", nombre: "Labradoodle ", detalle: "Macho\n4 meses\n💰500.00" },
   { img: "images/Westy.png", nombre: "Westy", detalle: "Macho\n5 meses\n💰750.00" },
   { img: "images/frensch h p.jpeg", nombre: "Frensch Poodle", detalle: "Hembra\n2 meses\n💰280.00\nEnvios Nacionales" },

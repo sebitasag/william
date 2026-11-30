@@ -1,18 +1,23 @@
 // Aquí puedes editar las fotos, nombres y el detalle/edad del perrito, solo necesitas reemplazar la información cuando necesites actualizar
 const CACHORROS = [
 
-  { img: "images/entrega Peru.jpeg", nombre: "Goldendoodle", detalle: "¡El amor no tiene fronteras! Nuestro hermoso Goldendoodle viajó desde Ecuador hasta Perú para comenzar una nueva aventura junto a su familia. ❤️🐾 ¡Gracias por confiar en nosotros!" },
+  
+  { img: "images/Entrega Pastor.jpeg", nombre: "Pastor Alemán", detalle: "Una espectacular entrega para una familia increíble. ❤️🐾" },
   { img: "images/Schnauzer H.jpeg",nombre: "Schnauzer", detalle: "Hembra y Macho\n2 meses\n💰350.00\nEnvios Nacionales." },
   { img: "images/Entrega Frensch - copia.jpeg", nombre: "Frensch Poodle", detalle: "¡Un compañero fiel llega a su nuevo hogar!" },
   { img: "images/Cockapoo.jpeg", nombre: "Cockapoo", detalle: "Macho\n2 meses\n💰1000.00\nEnvios Nacionales" },
+  { img: "images/entrega Peru.jpeg", nombre: "Goldendoodle", detalle: "¡El amor no tiene fronteras! Nuestro hermoso Goldendoodle viajó desde Ecuador hasta Perú para comenzar una nueva aventura junto a su familia. ❤️🐾 ¡Gracias por confiar en nosotros!" },
   { img: "images/Chihuahua.png", nombre: "Chihuahua", detalle: "Macho\n2 meses\n💰120.00\nEnvios Nacionales" },
   { img: "images/Beagle H.jpeg", nombre: "Beagle", detalle: "Hembra\n2 meses\n💰350.00\nPago contra entrega." },
   { img: "images/Caniche Ojos Claros.jpeg", nombre: "Caniche Ojos Claros", detalle: "Macho\n2 meses\n💰280.00\nPago contra entrega." },
   { img: "images/maltipoo_apricot.jpeg", nombre: "Maltipoo", detalle: "Hembra\n4 meses\n💰1200.00" },
+  { img: "images/Entrega Caniche 2.jpeg", nombre: "Caniche Mini", detalle: "Convivir con tu amigo leal de 4 patas 🐾" },
   { img: "images/Westy.png", nombre: "Westy", detalle: "Macho\n5 meses\n💰750.00" },
+  { img: "images/Pequines Entrega.jpg", nombre: "Pequinés", detalle: "Maravillosa pequeña que llega a su nuevo hogar. ❤️🐾" },
   { img: "images/Bulldog negra frente.jpg", nombre: "Bulldog Frances", detalle: "Hembra\n2 meses\n💰550.00\nEnvios Nacionales" },
   { img: "images/g20_cocker.jpeg", nombre: "Cocker", detalle: "🎀 ¡Nuestro pequeño consentido ya está en casa! 🏡" },
   { img: "images/cliente_goldendoodle.jpeg", nombre: "Goldendoodle", detalle: "Una entrega especial para una familia especial. ❤️🐾" },
+  { img: "images/Golden niña entrega.jpg", nombre: "Golden Retriever", detalle: "El amor incondicional que se siente desde el primer abrazo ❤️🐾" },
   { img: "images/g13_pomerania_mini.jpeg", nombre: "Pomerania mini", detalle: "🐾Un cachorro, una nueva familia. Gracias por confiar en Willin Mascotas 💛🐶" },
   { img: "images/g14_goldendoodle.jpeg", nombre: "Goldendoodle", detalle: "🐾 Amor a primera huellita 💖" },
   { img: "images/g15_pequines.jpeg", nombre: "Pequinés", detalle: "🐶 Nuevo integrante, nueva felicidad ✨" },

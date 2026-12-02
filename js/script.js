@@ -4,7 +4,6 @@ document.addEventListener('DOMContentLoaded', function () {
   var portadaSlides = [
     { src: 'img/banner-1.jpeg', alt: 'Cachorros de Willin Mascotas' },
     { src: 'img/banner-4.png', alt: 'Cachorros buscando un hogar' },
-    { src: 'img/banner-3.jpeg', alt: 'Willin Mascotas' },
     { src: 'img/banner-2.jpeg', alt: 'Cachorros de Willin Mascotas' },
   ];
   var carousel = document.getElementById('heroCarousel');

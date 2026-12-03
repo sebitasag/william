@@ -9,7 +9,7 @@ const CACHORROS = [
   { img: "images/Cockapoo.jpeg", nombre: "Cockapoo", detalle: "Macho\n2 meses\n💰1000.00\nEnvios Nacionales" },
   { img: "images/entrega Peru.jpeg", nombre: "Goldendoodle", detalle: "¡El amor no tiene fronteras! Nuestro hermoso Goldendoodle viajó desde Ecuador hasta Perú para comenzar una nueva aventura junto a su familia. ❤️🐾 ¡Gracias por confiar en nosotros!" },
   { img: "images/shihtzu.jpeg", nombre: "Shih Tzu", detalle: "Hembra\n2 meses\n💰400.00" },
-  { img: "images/Chihuahua.png", nombre: "Chihuahua", detalle: "Macho\n2 meses\n💰120.00\nEnvios Nacionales" },
+  { img: "images/pug.jpeg", nombre: "Pug", detalle: "Macho\n2 meses\n💰350.00\nEnvios Nacionales" },
   { img: "images/Beagle H.jpeg", nombre: "Beagle", detalle: "Hembra\n2 meses\n💰350.00\nPago contra entrega." },
   { img: "images/Caniche Ojos Claros.jpeg", nombre: "Caniche Ojos Claros", detalle: "Macho\n2 meses\n💰280.00\nPago contra entrega." },
   { img: "images/maltipoo_apricot.jpeg", nombre: "Maltipoo", detalle: "Hembra\n4 meses\n💰1200.00" },

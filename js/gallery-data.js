@@ -1,6 +1,7 @@
 // Aquí puedes editar las fotos, nombres y el detalle/edad del perrito, solo necesitas reemplazar la información cuando necesites actualizar
 const CACHORROS = [
 
+  { img: "images/caniche_apricot.jpeg",nombre: "Caniche Apricot", detalle: "Hembra\n2 meses\n💰850.00\nEnvios Nacionales." },
   { img: "images/Entrega Goldendoodle.jpeg", nombre: "Goldendoodle", detalle: "Tu compañia incondicional en tus momentos más espléndidos.🌟🌺" },
   { img: "images/goldendoodle.jpeg",nombre: "Goldendoodle", detalle: "Hembra\n2 meses\n💰850.00\nEnvios Nacionales." },
   { img: "images/Entrega Pastor.jpeg", nombre: "Pastor Alemán", detalle: "Una espectacular entrega para una familia increíble. ❤️🐾" },
@@ -14,13 +15,13 @@ const CACHORROS = [
   { img: "images/Caniche Ojos Claros.jpeg", nombre: "Caniche Ojos Claros", detalle: "Macho\n2 meses\n💰280.00\nPago contra entrega." },
   { img: "images/maltipoo_apricot.jpeg", nombre: "Maltipoo", detalle: "Hembra\n4 meses\n💰1200.00" },
   { img: "images/Entrega Caniche 2.jpeg", nombre: "Caniche Mini", detalle: "Convivir con tu amigo leal de 4 patas 🐾" },
-  { img: "images/Westy.png", nombre: "Westy", detalle: "Macho\n5 meses\n💰750.00" },
+  { img: "images/cliente_shihtzu.jpeg", nombre: "Shih Tzu", detalle: "Una pequeña huella que llega al corazón." },
   { img: "images/Pequines Entrega.jpg", nombre: "Pequinés", detalle: "Maravillosa pequeña que llega a su nuevo hogar. ❤️🐾" },
   { img: "images/g20_cocker.jpeg", nombre: "Cocker", detalle: "🎀 ¡Nuestro pequeño consentido ya está en casa! 🏡" },
   { img: "images/cliente_goldendoodle.jpeg", nombre: "Goldendoodle", detalle: "Una entrega especial para una familia especial. ❤️🐾" },
   { img: "images/Golden niña entrega.jpg", nombre: "Golden Retriever", detalle: "El amor incondicional que se siente desde el primer abrazo ❤️🐾" },
   { img: "images/g13_pomerania_mini.jpeg", nombre: "Pomerania mini", detalle: "🐾Un cachorro, una nueva familia. Gracias por confiar en Willin Mascotas 💛🐶" },
-  { img: "images/g14_goldendoodle.jpeg", nombre: "Goldendoodle", detalle: "🐾 Amor a primera huellita 💖" },
+  { img: "images/g14_goldendoodle.jpeg", nombre: "Goldendoodleo", detalle: "🐾 Amor a primera huellita 💖" },
   { img: "images/g15_pequines.jpeg", nombre: "Pequinés", detalle: "🐶 Nuevo integrante, nueva felicidad ✨" },
   { img: "images/g16_goldendoodle.jpeg", nombre: "Goldendoodle", detalle: "🐶 Momentos que se vuelven eternos ✨" },
   { img: "images/g17_chihuahua.jpeg", nombre: "Chihuahua", detalle: "💫 Más que una mascota, un amigo" },
